@@ -1,13 +1,16 @@
-# Arbeiten mit GitHub
-## Issues
-Bevor man die Arbeit an einem Problem oder einem Feature beginnt, erstellt man sich ein entsprechendes Issue mit (falls nicht schon eins erstellt worden ist). Dieses Issue braucht einen passenden Namen und eine aussagekräftige Beschreibung was die Änderung des Codes zum Ziel hat. Zuletzt müssen noch die Mitarbeiter an einem Issue hinzugefügt werden. Falls es sich um ein Issue handelt, welches eine Unteraufgabe eines bestehenden Issues ist, muss es als Sub-Issue erstellt werden.
+## Arbeiten mit GitHub
 
-## Branches 
-Nachdem man ein passendes Issue erstellt hat bildet man eine neue Branch aus main die für das Issue vorgesehen ist. Diese sollte nach dem gleichen Issue benannt werden. 
-Man muss darauf achten nicht auf Branches zu arbeiten die anderen Mitarbeitern zugewiesen worden sind. 
+### Issues
 
-## Pull requests
-Ist man mit der Bearbeitung eines Issues fertig, erstellt man mit der entsprechenden Branch einen Pull request auf die main Branch. Dabei sollte das zu schließende Issue verlinkt werden damit dieses automatisch mit geschlossen wird oder es sollte manuell geschlossen werden. Die Pull request wird dann von Oliver zeitnah bearbeitet (eine Nachricht hilft da oft ;) ). Eigene push Befehle direkt auf main werden abgelehnt. 
+Bevor mit der Arbeit an einem Problem oder einer neuen Funktion begonnen wird, erstellt man ein entsprechendes Issue (sofern noch keins existiert). Dieses Issue benötigt einen passenden, prägnanten Namen und eine aussagekräftige Beschreibung, die das Ziel der Codeänderung klar umreißt. Abschließend werden die zuständigen Mitarbeiter dem Issue hinzugefügt. Handelt es sich um eine Unteraufgabe eines bereits bestehenden Issues, muss es als Sub-Issue erstellt werden.
+
+### Branches
+
+Nachdem ein passendes Issue erstellt wurde, wird eine neue Branch von der `main`-Branch abgeleitet, die speziell für dieses Issue vorgesehen ist. Diese Branch sollte idealerweise nach dem zugehörigen Issue benannt werden, um die Zuordnung zu erleichtern. Es ist wichtig darauf zu achten, nicht an Branches zu arbeiten, die anderen Mitarbeitern zugewiesen wurden.
+
+### Pull Requests
+
+Sobald die Bearbeitung eines Issues abgeschlossen ist, erstellt man mit der entsprechenden Branch einen Pull Request in Richtung der `main`-Branch. Dabei sollte das zu schließende Issue verlinkt werden, damit es automatisch geschlossen wird, oder es muss manuell geschlossen werden. Der Pull Request wird dann zeitnah von Oliver bearbeitet (eine kurze Nachricht kann hier oft hilfreich sein 😉). Direkte Push-Befehle auf die `main`-Branch werden grundsätzlich abgelehnt.
 
 # Coding Style Guide
 ##  
