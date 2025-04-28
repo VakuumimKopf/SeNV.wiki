@@ -1,1 +1,1 @@
-Welcome to the SeNV wiki!
+Willkommen zum SeNV-Wiki.
