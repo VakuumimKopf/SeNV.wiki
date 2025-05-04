@@ -1,4 +1,7 @@
-## Erste Schritte 
+## Organization
+Wir haben uns intern über ein GitHub Projekt organisiert, indem wir die Aufgaben in Issues aufgeteilt haben und auf einer Roadmap mit Due Date versehen haben. Jeder war für die ihm zugewiesenen Issues und deren Branches verantwortlich. 
+
+## Erste Schritte und Überlegungen
 
 [Erster UML-Entwurf für Nodes ](https://www.planttext.com?text=PP3T3SCW38GdO0Slm09H7x99PH6hia9CP9FEN_93GEaBuixdxmIZPTIyBT4vcrb0av5p8Q8PJCfVqge2BgG8LPQ3r0AAjCXAolSTTNw795Mpv9Ada3b9xqSKElM-3I_lQzC0AuVczeLbTiXhoVkjzTtEN-CzQPtd4mz-1HJsxh9ye1y_QJ1SgJvKmOtXt4WobV_z0G00 )
 
