@@ -16,9 +16,12 @@ Sobald die Bearbeitung eines Issues abgeschlossen ist, erstellt man mit der ents
 
 ## Coding Style Guide
 
+### Coding Style Tool
+Wir nutzen für unser Projekt das Falke8 Tool, um unseren Code zu vereinheitlichen und zu Übersichtlichkeit zu gewährleisten. Dieses Tool sollte jeder auf seiner eigenen Arbeitsumgebung einrichten um sich an die vorgegebenen Richtlinien zu halten. Die Richtlinien zum Coding Style werden durch eine GitHub Action enforced, die den Code überprüft. 
+
 ### Kommentare
 
-Kommentare sollten stets in deutscher Sprache verfasst sein und dazu dienen, den aktuellen Codeabschnitt zu erläutern. Kommentare, die lediglich auskommentierten Code darstellen, sind nach Abschluss des zugehörigen Issues zu entfernen. Kommentare beziehen sich immer auf den nachfolgenden Code und sollten daher nicht unterhalb der Codezeilen stehen, die sie erklären.
+Kommentare sollten stets in englischer Sprache verfasst sein und dazu dienen, den aktuellen Codeabschnitt zu erläutern. Kommentare, die lediglich auskommentierten Code darstellen, sind nach Abschluss des zugehörigen Issues zu entfernen. Kommentare beziehen sich immer auf den nachfolgenden Code und sollten daher nicht unterhalb der Codezeilen stehen, die sie erklären.
 
 ### Variablen
 
