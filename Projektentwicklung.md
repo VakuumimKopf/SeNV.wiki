@@ -15,5 +15,5 @@ Nachdem wir uns näher mit der Entwicklung beschäftigt haben, sind uns ein paar
 Im Verlauf der Entwicklung der einzelnen Nodes präsentierten sich viele unterschiedliche Herrausforderungen.
 Wahrscheinlich die häufigsten Probleme bereiteten merge-Konflikte oder andere git-basierte Fehler. Das liegt daran, dass wir noch recht unerfahren sind was gemeinsame Entwicklung und Versionsmanagement angeht. Dies könnte durch einen strikteren Zeitplan und eine stärkere Trennung der Aufgaben behoben werden. Da wir jedoch häufig im Nachhinein weitere Anpassungen machen mussten überschnitten sich oft die Änderungen von 2 Personen.
 
-Ein weiteres Problem stellte die Verbindung mit dem Roboter dar, wenn z.B. das Kamerabild lange genug nicht übertragen wurde, ist der Roboter abgestürzt. Jetzt wissen wir, dass dieses Problem hauptsächlich von der Überlastung der Wlan Netzwerkes am Testplatz stammt.
+Ein weiteres Problem stellte die Verbindung mit dem Roboter dar, wenn z.B. das Kamerabild lange genug nicht übertragen wurde, ist der Roboter abgestürzt. Jetzt wissen wir, dass dieses Problem hauptsächlich von der Überlastung des Wlan Netzwerkes am Testplatz stammt.
 
