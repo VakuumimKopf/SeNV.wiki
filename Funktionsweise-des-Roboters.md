@@ -12,7 +12,8 @@
 
 ### Ampel
 
-### Umfahren
+### Hinderniss Umfahren
+Wird ein Hindernis erkannt, so wird die betreffende Aktion initialisiert und der Roboter stoppt, um sich zu vergewissern, ob sich das Hindernis auf der Fahrbahn befindet. Sofern ein Hinderniss auf der Spur ist, dann wechseselt der Bot die Spur. Dies erfolgt durch eine 90°-Wendung nach links, gefolgt von einer geraden Fortsetzung der Fahrt in Richtung des Hindernisses. Anschließend wird eine weitere 90°-Wendung nach rechts ausgeführt. In der Folge wird der Roboter, solange das Hindernis mit dem Laserscanner erfasst wird, parallel zu diesem fortbewegt. Schlussendlich vollzieht er eine erneut den Spurwechsel, welche den Abschluss der Aktion markiert.
 ### Schilderkennung
 
 #### Parken
