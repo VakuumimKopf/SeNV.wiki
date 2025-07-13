@@ -33,6 +33,8 @@ Bleibt die Variable = "empty" dreht sich der Roboter um 90° und fährt anschlie
 Für alle anschließenden Parklücken funktioniert der Prozess analog, nur ist die erste Distanz die zurückgelegt wird, um mittig neben der Lücke zu stehen, etwas geringer.
 
 ### Kreuzung
+Sobald eines der 3 Kreuzungsschilder erkannt wurde, gibt die state_machine an die intersection_com Node und überträgt gleich in der Action, als Zusatzinformation das erkannte Schild. Intersection_con fährt zunächst weiter mit Linienverfolgung aktiviert auf das Kreuzung zu, und schaut ständig auf das aktuell erkannte Schild und ob dieses noch mit dem Übergebenen übereinstimmt. Sollte das nicht mehr der Fall sein wird ein Counter erhöht. Dieser Counter dient als Schutz falls die Bilderkennung einen Fehler gemacht hat und wird immer zurückgesetzt, wenn das übergebene Schild wieder erkannt wurde. In dem Moment in dem der Counter 3 erreicht, geht intersection_con davon aus, dass der Roboter am Kreuzungsschild vorbei gefahren ist und sich nun auf der Kreuzung befindet. Je nach am Anfang übergebenem Schild geht er in den entsprechenden Modus und führt eine feste Abfolge von Fahrbefehlen aus. Am Ende schaltet er wieder auf Linienverfolgung und beendet die Action und übergibt wieder an die state_machine.
+
 
 ### Fußgängerüberweg
 Sobald ein Fußgängerüberwegsschild erkannt wurde, wird von der State Machine eine Action aufgerufen, welche von der crosswalk_con Node verarbeitet wird.
