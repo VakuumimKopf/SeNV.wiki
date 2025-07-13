@@ -13,12 +13,9 @@ Die Spurverfolgung wird in der lane_detect Node realisiert. Als Eingabe bekommt 
 
 ![Lane Pipeline](https://uml.planttext.com/plantuml/png/RLHDYzim4BtxLmmBFGPA2pquK3RxaLreovOMSkXDYYVsDFBOZAI4flIVzAVqjd-i8zbE3Bkvn9BUpBnvywHh7uo4sBeYK708D-Ig0ueHYnGYrtxnbNfqn5WK6LeKPSA0CnNoikXrYm9r35URJkQHL_2x0FsL3sAY3t67lFZKiK82eIXWEHxhgIV3SEEYZ7ktXlaNt5SrmXq6tAO2o-9FCI-tYhk0vEQLdYmACdnu-mQCzTk6aJB9VFWDVG1YU0-FdT2fus2qtrN6KGW8PaY8kLAvVludy1Cr_e8193wXKq3v6Ei6LgxMLA5femV3H-HSRKvoJIxaPcTgnBwdpBD20PIzzXfqzPcOz8_DjYap5601A_QgLdrPMnq2LpdqIsBj-iXx9PysXWmJTl5nIjcf493h8koCqmxXY9Fytxiy3zrJRLA_Ca4J4wYHJHmqo8LFKJNG3vHoLkWXe-ICEdHJhan1eyPbZjHqiHt9ML6tPC0kIpLDQuDY7P9Dcavz66w6tlsaYtwfDVUQEEg1uBRH5B0sZLZJi1jh7v7yQxgq55BX6eMundPA-bAZvxzMg8QH4BmR5HeoZCbsoIys6UvStsAjlPvYZI_C-oDwqxRQVXBtx8sR73ubrtbiS1-wGIzbYSdHOUHqxvMWL9dENPHjCthK7wOO-qe4IPLCZADvqhrMt_k1-ApUB5Q9boiLHAtQ61qHw_4bMg7w6cGpCpp5qCUGPs5H-SYWLpgQDD7hx_IYBVKnwVhYMiURtfx_)
 
-Erster Entwurf für UML Diagramm:
-https://www.planttext.com?text=PP3T3SCW38GdO0Slm09H7x99PH6hia9CP9FEN_93GEaBuixdxmIZPTIyBT4vcrb0av5p8Q8PJCfVqge2BgG8LPQ3r0AAjCXAolSTTNw795Mpv9Ada3b9xqSKElM-3I_lQzC0AuVczeLbTiXhoVkjzTtEN-CzQPtd4mz-1HJsxh9ye1y_QJ1SgJvKmOtXt4WobV_z0G00 
-
-Überarbeiteter Entwurf für UML Diagramm:
-https://www.planttext.com?text=RL9HQiCm33s1xo3ojNraHnXbx0JRPoX3IPJKr963ehIKqhjFJfCbAmKRh2U_foVPkq5HTEo2qzY3HYYZQkoWzaAL-iYkn-g8BK7Ma_Z-G781ZZKD6U00VzZL5G47ag52Pf8zv7KySmulhv1DYSoveiAE1F_bUbzbxkRMAbLabHW2oQRC2avrc7uCsJk06XLBauSC9xTWbKxc8eEhPG4ApshXlPM5P72FSbp2csrRYooylS6IVe0VnPBngJd80pMQls-CEkli6Ums3MxcK8i_UMupDnyWDrgH0XkcSnoL88b1RDQX9zlVn568qt7a6ZvHYN5iK4hoEdBhoD14dqNICvl6neKnPzPm9fauTwqFQkWGqgCgXV14Itnxc1pTVIQbcNEsuYGjbWJ8y1NjLrdlAtquUhOXOmV1C-cb9uYYX-XsTiT-uoy0
-
+Hierbei sind vor allem zu bemerken, dass die vor der Filterung erkannten Linien möglichst viele sein sollten, da so das System am besten arbeiten kann. Es sollten also möglichst helle Lichtbedingungen herrschen, da sonst Linien falsch erkannt werden könnten.
+Ein Problem der Performance durch zu viele Vergleiche zwischen den einzelnen Linien haben wir dadurch gelöst, die Linien erst mit einem sehr einfachen, aber ungenauen Algorithmus zu Gruppieren. Erst danach werden innerhalb der Gruppen mit einem genaueren, aber aufwändigeren Algorithmus verglichen, um weniger Vergleiche zu erzielen. 
+Der Ouput Array mit den Mittellinien, wird am Ende immer gepublished auf einem eigenen Topic. Diese wird von dem Driver subscribed und auf Bedarf in Fahrlogik umgewandelt. 
 
 ### Ampel
 Wenn eine Ampel in einem bestimmten Bereich, rechts des Roboters, grün anzeigt, fährt er los und die anderen Routinen können beginnen. Das Grün muss dabei in einem spezifischen Farbbereich liegen und einen festgelegten Anteil des Bildes ausmachen. Man kann die Ampelerkennung mittels der Variable "green_seen" in Zeile 33 in state_machine.py an- oder ausschalten. 
