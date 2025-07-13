@@ -5,7 +5,7 @@ Wir haben uns intern über ein GitHub Projekt organisiert, indem wir die Aufgabe
 Ganz am Anfang haben wir uns erst überlegt, wie unser Programm strukturiert sein soll. Anschließend haben wir ein UML Diagramm erstellt um uns bei unserer Entwicklung zu unterstützen.
 Dazu ist natürlich wichtig welche Aufgaben der Roboter erfüllen muss. (Dazu finden Sie hier mehr. link einfügen!)
 
-[Erster UML-Entwurf für Nodes ](https://www.planttext.com?text=PP3T3SCW38GdO0Slm09H7x99PH6hia9CP9FEN_93GEaBuixdxmIZPTIyBT4vcrb0av5p8Q8PJCfVqge2BgG8LPQ3r0AAjCXAolSTTNw795Mpv9Ada3b9xqSKElM-3I_lQzC0AuVczeLbTiXhoVkjzTtEN-CzQPtd4mz-1HJsxh9ye1y_QJ1SgJvKmOtXt4WobV_z0G00 )
+![Erster Entwurf](https://uml.planttext.com/plantuml/png/PP3T3SCW38GdO0Slm09H7x99PH6hia9CP9FEN_93GEaBuixdxmIZPTIyBT4vcrb0av5p8Q8PJCfVqge2BgG8LPQ3r0AAjCXAolSTTNw795Mpv9Ada3b9xqSKElM-3I_lQzC0AuVczeLbTiXhoVkjzTtEN-CzQPtd4mz-1HJsxh9ye1y_QJ1SgJvKmOtXt4WobV_z0G00)
 
 Nachdem wir uns näher mit der Entwicklung beschäftigt haben, sind uns ein paar Aspekte aufgefallen welche von unserem ersten Entwurf angepasst werden mussten. 
 
